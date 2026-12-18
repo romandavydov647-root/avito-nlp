@@ -1,0 +1,6 @@
+*.csv
+*.db
+data/
+span_model*/
+__pycache__/
+.ipynb_checkpoints/
