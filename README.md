@@ -22,3 +22,10 @@
 
 ```bash
 pip install -r requirements.txt
+2.Положить train.csv, val.csv, test.csv в корень проекта.
+
+3.Запустить solution.ipynb сверху вниз (или Выполнить все).
+
+В конце создаётся answer.csv с колонками chat_id,target_price и
+проверками формата (число строк, уникальность chat_id, отсутствие
+NaN/пустых, NONE заглавными, цены с запятой в кавычках).
